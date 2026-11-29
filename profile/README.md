@@ -99,27 +99,39 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/KRONVEX/KRONVEX.github.io"><b><code>KRONVEX.github.io</code></b></a></td>
-      <td>Official KRONVEX web platform (kronvex.github.io) — Cross-Platform Apps Storefront, Local In-Br…</td>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-ui"><b><code>kronvex-template-ui</code></b></a></td>
+      <td>KRONVEX UI Design System - 47 WAI-ARIA + OptixZero Components, W3C DTCG to CSS/TS/Flutter/Swift…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-api"><b><code>kronvex-api</code></b></a></td>
-      <td>Official KRONVEX Unified Edge REST API v1, OpenAPI 3.1.0 Contract, Postman v2.1 Collection and…</td>
-      <td align="center"><code>JavaScript</code></td>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-ai"><b><code>kronvex-template-ai</code></b></a></td>
+      <td>KRONVEX AI and Agentic RAG Core - Hybrid BM25+Vector RRF, 4-Layer Firewall, SSE Multi-Agent DAG…</td>
+      <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-mcp"><b><code>kronvex-mcp</code></b></a></td>
-      <td>Official KRONVEX Code-Mode MCP Server - 98.4% token reduction (~650 tokens), 4-layer NexusMCP s…</td>
-      <td align="center"><code>JavaScript</code></td>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-cloud"><b><code>kronvex-template-cloud</code></b></a></td>
+      <td>KRONVEX Multi-Cloud, Edge and Billing Core - Hono 4, 9-Cloud IaC (GCP/Azure/AWS/OCI/Contabo/Fir…</td>
+      <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-cli"><b><code>kronvex-cli</code></b></a></td>
-      <td>Official KRONVEX Terminal CLI (kronvex / kvx) - 33-capability zero-dep agent-native CLI, live M…</td>
-      <td align="center"><code>JavaScript</code></td>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-mobile"><b><code>kronvex-template-mobile</code></b></a></td>
+      <td>KRONVEX Mobile and Cross-Platform Core - Expo SDK 53, Universal Links, Maestro E2E and Live Sim…</td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-desktop"><b><code>kronvex-template-desktop</code></b></a></td>
+      <td>KRONVEX Desktop Native Core - Tauri v2 Rust Core, AES-GCM-256 Vault, Ed25519 Auto-Update and Op…</td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-template-web"><b><code>kronvex-template-web</code></b></a></td>
+      <td>KRONVEX Web, Docs and GEO Marketing Core - Astro 5, Tailwind v4, MDX, llms.txt, JSON-LD and 6-L…</td>
+      <td align="center"><code>Astro</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
   </tbody>
