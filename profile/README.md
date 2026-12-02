@@ -99,6 +99,18 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/KRONVEX/nexus-mcp-engine"><b><code>nexus-mcp-engine</code></b></a></td>
+      <td>NexusMCP v1.0 - Zero-Dependency Code-Mode Universal MCP Super-Gateway (-98% tokens), Upstream M…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-ai-for-beginners"><b><code>kronvex-ai-for-beginners</code></b></a></td>
+      <td>KRONVEX AI For Beginners - Unified 6-Track, 24-Module Interactive AI Engineering Academy, 6 Liv…</td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-template-ui"><b><code>kronvex-template-ui</code></b></a></td>
       <td>KRONVEX UI Design System - 47 WAI-ARIA + OptixZero Components, W3C DTCG to CSS/TS/Flutter/Swift…</td>
       <td align="center"><code>TypeScript</code></td>
@@ -120,18 +132,6 @@
       <td><a href="https://github.com/KRONVEX/kronvex-template-mobile"><b><code>kronvex-template-mobile</code></b></a></td>
       <td>KRONVEX Mobile and Cross-Platform Core - Expo SDK 53, Universal Links, Maestro E2E and Live Sim…</td>
       <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-desktop"><b><code>kronvex-template-desktop</code></b></a></td>
-      <td>KRONVEX Desktop Native Core - Tauri v2 Rust Core, AES-GCM-256 Vault, Ed25519 Auto-Update and Op…</td>
-      <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-web"><b><code>kronvex-template-web</code></b></a></td>
-      <td>KRONVEX Web, Docs and GEO Marketing Core - Astro 5, Tailwind v4, MDX, llms.txt, JSON-LD and 6-L…</td>
-      <td align="center"><code>Astro</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
   </tbody>
