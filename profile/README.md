@@ -102,6 +102,12 @@
       <td><a href="https://github.com/KRONVEX/nexus-mcp-engine"><b><code>nexus-mcp-engine</code></b></a></td>
       <td>NexusMCP v1.0 - Zero-Dependency Code-Mode Universal MCP Super-Gateway (-98% tokens), Upstream M…</td>
       <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 1 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/zeroburn-token-optimizer"><b><code>zeroburn-token-optimizer</code></b></a></td>
+      <td>ZeroBurn v1.0 - 6-Layer Full-Stack AI Token Optimizer ($0 LLM, 0 deps): SmartCrusher CLI/JSON/d…</td>
+      <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-template-cloud"><b><code>kronvex-template-cloud</code></b></a></td>
       <td>KRONVEX Multi-Cloud, Edge and Billing Core - Hono 4, 9-Cloud IaC (GCP/Azure/AWS/OCI/Contabo/Fir…</td>
-      <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-mobile"><b><code>kronvex-template-mobile</code></b></a></td>
-      <td>KRONVEX Mobile and Cross-Platform Core - Expo SDK 53, Universal Links, Maestro E2E and Live Sim…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
