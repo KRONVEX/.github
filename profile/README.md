@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/ironwall-advanced-security"><b><code>ironwall-advanced-security</code></b></a></td>
+      <td>IronWall v4.5 - Zero-Dependency 10-Engine Security Scanner (OSV.dev, CISA KEV, EPSS, Slopsquatt…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/zeroburn-token-optimizer"><b><code>zeroburn-token-optimizer</code></b></a></td>
       <td>ZeroBurn v1.0 - 6-Layer Full-Stack AI Token Optimizer ($0 LLM, 0 deps): SmartCrusher CLI/JSON/d…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-template-ai"><b><code>kronvex-template-ai</code></b></a></td>
       <td>KRONVEX AI and Agentic RAG Core - Hybrid BM25+Vector RRF, 4-Layer Firewall, SSE Multi-Agent DAG…</td>
-      <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-cloud"><b><code>kronvex-template-cloud</code></b></a></td>
-      <td>KRONVEX Multi-Cloud, Edge and Billing Core - Hono 4, 9-Cloud IaC (GCP/Azure/AWS/OCI/Contabo/Fir…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
