@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/optixzero-design-engine"><b><code>optixzero-design-engine</code></b></a></td>
+      <td>OptixZero v1.0 - Zero-GPU, Zero-Heavy-Library Photorealistic UI, Optical Materials, Compiled CS…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/ironwall-advanced-security"><b><code>ironwall-advanced-security</code></b></a></td>
       <td>IronWall v4.5 - Zero-Dependency 10-Engine Security Scanner (OSV.dev, CISA KEV, EPSS, Slopsquatt…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-template-ui"><b><code>kronvex-template-ui</code></b></a></td>
       <td>KRONVEX UI Design System - 47 WAI-ARIA + OptixZero Components, W3C DTCG to CSS/TS/Flutter/Swift…</td>
-      <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-ai"><b><code>kronvex-template-ai</code></b></a></td>
-      <td>KRONVEX AI and Agentic RAG Core - Hybrid BM25+Vector RRF, 4-Layer Firewall, SSE Multi-Agent DAG…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
