@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/forgecore-engineering-engine"><b><code>forgecore-engineering-engine</code></b></a></td>
+      <td>ForgeCore v1.0 - Zero-Dependency Principal Software Engineering &amp; Agent Harness Engine: Risk-Ti…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/optixzero-design-engine"><b><code>optixzero-design-engine</code></b></a></td>
       <td>OptixZero v1.0 - Zero-GPU, Zero-Heavy-Library Photorealistic UI, Optical Materials, Compiled CS…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-ai-for-beginners"><b><code>kronvex-ai-for-beginners</code></b></a></td>
       <td>KRONVEX AI For Beginners - Unified 6-Track, 24-Module Interactive AI Engineering Academy, 6 Liv…</td>
-      <td align="center"><code>TypeScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-template-ui"><b><code>kronvex-template-ui</code></b></a></td>
-      <td>KRONVEX UI Design System - 47 WAI-ARIA + OptixZero Components, W3C DTCG to CSS/TS/Flutter/Swift…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
