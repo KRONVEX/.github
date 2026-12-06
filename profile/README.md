@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/infrapulse-engine"><b><code>infrapulse-engine</code></b></a></td>
+      <td>InfraPulse v1.0 - Zero-Downtime SQL/PostgreSQL Migration Guard, Dockerfile Optimizer, Kubernete…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/forgecore-engineering-engine"><b><code>forgecore-engineering-engine</code></b></a></td>
       <td>ForgeCore v1.0 - Zero-Dependency Principal Software Engineering &amp; Agent Harness Engine: Risk-Ti…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -126,12 +132,6 @@
       <td><a href="https://github.com/KRONVEX/zeroburn-token-optimizer"><b><code>zeroburn-token-optimizer</code></b></a></td>
       <td>ZeroBurn v1.0 - 6-Layer Full-Stack AI Token Optimizer ($0 LLM, 0 deps): SmartCrusher CLI/JSON/d…</td>
       <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-ai-for-beginners"><b><code>kronvex-ai-for-beginners</code></b></a></td>
-      <td>KRONVEX AI For Beginners - Unified 6-Track, 24-Module Interactive AI Engineering Academy, 6 Liv…</td>
-      <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
   </tbody>
