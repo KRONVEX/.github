@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/truevoice-writing-engine"><b><code>truevoice-writing-engine</code></b></a></td>
+      <td>TrueVoice v1.0 - Zero-Dependency Authentic Human Writing, Multilingual Anti-Slop (English + Ara…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/rankpulse-seo-geo-engine"><b><code>rankpulse-seo-geo-engine</code></b></a></td>
       <td>RankPulse v1.0 - Zero-Dependency Unified SEO + GEO (Generative Engine Optimization) Audit, AI-C…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/optixzero-design-engine"><b><code>optixzero-design-engine</code></b></a></td>
       <td>OptixZero v1.0 - Zero-GPU, Zero-Heavy-Library Photorealistic UI, Optical Materials, Compiled CS…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/ironwall-advanced-security"><b><code>ironwall-advanced-security</code></b></a></td>
-      <td>IronWall v4.5 - Zero-Dependency 10-Engine Security Scanner (OSV.dev, CISA KEV, EPSS, Slopsquatt…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
