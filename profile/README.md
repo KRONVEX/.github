@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/docforge-engine"><b><code>docforge-engine</code></b></a></td>
+      <td>DocForge v1.0 - Zero-Dependency Local Office (.docx, .xlsx, .pptx) &amp; PDF 1.4 Creation, Inspecti…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/synapse-graph"><b><code>synapse-graph</code></b></a></td>
       <td>SynapseGraph - Zero-Dependency Unified Code, Knowledge &amp; Episodic Memory Graph Engine (SQLite W…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/infrapulse-engine"><b><code>infrapulse-engine</code></b></a></td>
       <td>InfraPulse v1.0 - Zero-Downtime SQL/PostgreSQL Migration Guard, Dockerfile Optimizer, Kubernete…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/forgecore-engineering-engine"><b><code>forgecore-engineering-engine</code></b></a></td>
-      <td>ForgeCore v1.0 - Zero-Dependency Principal Software Engineering &amp; Agent Harness Engine: Risk-Ti…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
