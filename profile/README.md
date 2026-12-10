@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/synapse-graph"><b><code>synapse-graph</code></b></a></td>
+      <td>SynapseGraph - Zero-Dependency Unified Code, Knowledge &amp; Episodic Memory Graph Engine (SQLite W…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/truevoice-writing-engine"><b><code>truevoice-writing-engine</code></b></a></td>
       <td>TrueVoice v1.0 - Zero-Dependency Authentic Human Writing, Multilingual Anti-Slop (English + Ara…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/forgecore-engineering-engine"><b><code>forgecore-engineering-engine</code></b></a></td>
       <td>ForgeCore v1.0 - Zero-Dependency Principal Software Engineering &amp; Agent Harness Engine: Risk-Ti…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/optixzero-design-engine"><b><code>optixzero-design-engine</code></b></a></td>
-      <td>OptixZero v1.0 - Zero-GPU, Zero-Heavy-Library Photorealistic UI, Optical Materials, Compiled CS…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
