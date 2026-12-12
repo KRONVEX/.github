@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/cleancraft-engine"><b><code>cleancraft-engine</code></b></a></td>
+      <td>CleanCraft v1.0 - Clean-Room Feature Adaptation, Design-Token &amp; WCAG 2.2 Contrast Gate, Edge-Ma…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/docforge-engine"><b><code>docforge-engine</code></b></a></td>
       <td>DocForge v1.0 - Zero-Dependency Local Office (.docx, .xlsx, .pptx) &amp; PDF 1.4 Creation, Inspecti…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/rankpulse-seo-geo-engine"><b><code>rankpulse-seo-geo-engine</code></b></a></td>
       <td>RankPulse v1.0 - Zero-Dependency Unified SEO + GEO (Generative Engine Optimization) Audit, AI-C…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/infrapulse-engine"><b><code>infrapulse-engine</code></b></a></td>
-      <td>InfraPulse v1.0 - Zero-Downtime SQL/PostgreSQL Migration Guard, Dockerfile Optimizer, Kubernete…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
