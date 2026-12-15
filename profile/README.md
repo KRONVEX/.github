@@ -105,6 +105,12 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/KRONVEX.github.io"><b><code>KRONVEX.github.io</code></b></a></td>
+      <td>Official KRONVEX web platform (kronvex.github.io) — Cross-Platform Apps Storefront, Local In-Br…</td>
+      <td align="center"><code>TypeScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/careerpilot-engine"><b><code>careerpilot-engine</code></b></a></td>
       <td>CareerPilot v1.0 - Local-First AI Job-Search, Posting-Guard Prompt-Injection Firewall, Weighted…</td>
       <td align="center"><code>JavaScript</code></td>
@@ -125,12 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/synapse-graph"><b><code>synapse-graph</code></b></a></td>
       <td>SynapseGraph - Zero-Dependency Unified Code, Knowledge &amp; Episodic Memory Graph Engine (SQLite W…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/truevoice-writing-engine"><b><code>truevoice-writing-engine</code></b></a></td>
-      <td>TrueVoice v1.0 - Zero-Dependency Authentic Human Writing, Multilingual Anti-Slop (English + Ara…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
