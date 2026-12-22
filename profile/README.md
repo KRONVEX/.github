@@ -105,20 +105,20 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-ai-for-beginners"><b><code>kronvex-ai-for-beginners</code></b></a></td>
-      <td>KRONVEX AI For Beginners - Unified 6-Track, 24-Module Interactive AI Engineering Academy, 6 Liv…</td>
+      <td><a href="https://github.com/KRONVEX/KRONVEX.github.io"><b><code>KRONVEX.github.io</code></b></a></td>
+      <td>Official KRONVEX web platform (kronvex.github.io) — Cross-Platform Apps Storefront, Local In-Br…</td>
       <td align="center"><code>TypeScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/zeroburn-token-optimizer"><b><code>zeroburn-token-optimizer</code></b></a></td>
+      <td>ZeroBurn v1.0 - 6-Layer Full-Stack AI Token Optimizer ($0 LLM, 0 deps): SmartCrusher CLI/JSON/d…</td>
+      <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
       <td><a href="https://github.com/KRONVEX/kronvex-cli"><b><code>kronvex-cli</code></b></a></td>
       <td>Official KRONVEX Terminal CLI (kronvex / kvx) - 33-capability zero-dep agent-native CLI, live M…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/kronvex-api"><b><code>kronvex-api</code></b></a></td>
-      <td>Official KRONVEX Unified Edge REST API v1, OpenAPI 3.1.0 Contract, Postman v2.1 Collection and…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
@@ -129,8 +129,8 @@
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/KRONVEX/KRONVEX.github.io"><b><code>KRONVEX.github.io</code></b></a></td>
-      <td>Official KRONVEX web platform (kronvex.github.io) — Cross-Platform Apps Storefront, Local In-Br…</td>
+      <td><a href="https://github.com/KRONVEX/kronvex-ai-for-beginners"><b><code>kronvex-ai-for-beginners</code></b></a></td>
+      <td>KRONVEX AI For Beginners - Unified 6-Track, 24-Module Interactive AI Engineering Academy, 6 Liv…</td>
       <td align="center"><code>TypeScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
