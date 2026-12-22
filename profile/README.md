@@ -105,6 +105,24 @@
       <td align="center">★ 1 · ⑂ 0</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-api"><b><code>kronvex-api</code></b></a></td>
+      <td>Official KRONVEX Unified Edge REST API v1, OpenAPI 3.1.0 Contract, Postman v2.1 Collection and…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-cli"><b><code>kronvex-cli</code></b></a></td>
+      <td>Official KRONVEX Terminal CLI (kronvex / kvx) - 33-capability zero-dep agent-native CLI, live M…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/KRONVEX/kronvex-mcp"><b><code>kronvex-mcp</code></b></a></td>
+      <td>Official KRONVEX Code-Mode MCP Server - 98.4% token reduction (~650 tokens), 4-layer NexusMCP s…</td>
+      <td align="center"><code>JavaScript</code></td>
+      <td align="center">★ 0 · ⑂ 0</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/KRONVEX/KRONVEX.github.io"><b><code>KRONVEX.github.io</code></b></a></td>
       <td>Official KRONVEX web platform (kronvex.github.io) — Cross-Platform Apps Storefront, Local In-Br…</td>
       <td align="center"><code>TypeScript</code></td>
@@ -113,24 +131,6 @@
     <tr>
       <td><a href="https://github.com/KRONVEX/careerpilot-engine"><b><code>careerpilot-engine</code></b></a></td>
       <td>CareerPilot v1.0 - Local-First AI Job-Search, Posting-Guard Prompt-Injection Firewall, Weighted…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/cleancraft-engine"><b><code>cleancraft-engine</code></b></a></td>
-      <td>CleanCraft v1.0 - Clean-Room Feature Adaptation, Design-Token &amp; WCAG 2.2 Contrast Gate, Edge-Ma…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/docforge-engine"><b><code>docforge-engine</code></b></a></td>
-      <td>DocForge v1.0 - Zero-Dependency Local Office (.docx, .xlsx, .pptx) &amp; PDF 1.4 Creation, Inspecti…</td>
-      <td align="center"><code>JavaScript</code></td>
-      <td align="center">★ 0 · ⑂ 0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/KRONVEX/synapse-graph"><b><code>synapse-graph</code></b></a></td>
-      <td>SynapseGraph - Zero-Dependency Unified Code, Knowledge &amp; Episodic Memory Graph Engine (SQLite W…</td>
       <td align="center"><code>JavaScript</code></td>
       <td align="center">★ 0 · ⑂ 0</td>
     </tr>
