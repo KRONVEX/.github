@@ -15,7 +15,10 @@
     <img src="https://img.shields.io/badge/Organization-KRONVEX-090D16?style=for-the-badge&logo=github&logoColor=38BDF8" alt="KRONVEX Organization" />
   </a>
   <a href="https://github.com/khalid-naami">
-    <img src="https://img.shields.io/badge/Founder-Khalid%20Naami-1E1B4B?style=for-the-badge&logo=githubsponsors&logoColor=818CF8" alt="Founder Khalid Naami" />
+    <img src="https://img.shields.io/badge/Founder%20%26%20CEO-Khalid%20Naami-1E1B4B?style=for-the-badge&logo=githubsponsors&logoColor=818CF8" alt="Founder & CEO Khalid Naami" />
+  </a>
+  <a href="https://www.linkedin.com/company/kronvex-org/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-KRONVEX-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="KRONVEX on LinkedIn" />
   </a>
   <a href="https://khalidnaami.com" target="_blank">
     <img src="https://img.shields.io/badge/Research%20%26%20Web-khalidnaami.com-0369A1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
@@ -209,8 +212,8 @@ We welcome serious engineers, researchers, and strategic partners interested in 
 - **Contributing Guidelines:** [CONTRIBUTING.md](https://github.com/KRONVEX/.github/blob/main/CONTRIBUTING.md)
 - **Security Disclosure:** [SECURITY.md](https://github.com/KRONVEX/.github/blob/main/SECURITY.md)
 - **Code of Conduct:** [CODE_OF_CONDUCT.md](https://github.com/KRONVEX/.github/blob/main/CODE_OF_CONDUCT.md)
-- **Official Organization Contact:** [research@kronvex.org](mailto:research@kronvex.org)
-- **Founder & Lead Architect:** [@khalid-naami](https://github.com/khalid-naami) · [khalidnaami.com](https://khalidnaami.com) · [research@khalidnaami.com](mailto:research@khalidnaami.com)
+- **Official Organization Contact:** [research@kronvex.org](mailto:research@kronvex.org) · [LinkedIn](https://www.linkedin.com/company/kronvex-org/)
+- **Founder & CEO:** [@khalid-naami](https://github.com/khalid-naami) · [khalidnaami.com](https://khalidnaami.com) · [LinkedIn](https://www.linkedin.com/in/khalid-naami/) · [research@khalidnaami.com](mailto:research@khalidnaami.com)
 
 ---
 

@@ -140,7 +140,7 @@ python .github/scripts/kronvex_engine.py --offline --force
 
 ## Maintainer & Leadership
 
-Maintained by **[@khalid-naami](https://github.com/khalid-naami)** — Founder & Lead Architect of **[KRONVEX](https://github.com/KRONVEX)**.
+Maintained by **[@khalid-naami](https://github.com/khalid-naami)** — Founder & CEO of **[KRONVEX](https://github.com/KRONVEX)**.
 
-* **Organization:** [github.com/KRONVEX](https://github.com/KRONVEX) · [research@kronvex.org](mailto:research@kronvex.org)
-* **Web & Research:** [khalidnaami.com](https://khalidnaami.com) · [research@khalidnaami.com](mailto:research@khalidnaami.com)
+* **Organization:** [github.com/KRONVEX](https://github.com/KRONVEX) · [LinkedIn](https://www.linkedin.com/company/kronvex-org/) · [research@kronvex.org](mailto:research@kronvex.org)
+* **Web & Research:** [khalidnaami.com](https://khalidnaami.com) · [LinkedIn](https://www.linkedin.com/in/khalid-naami/) · [research@khalidnaami.com](mailto:research@khalidnaami.com)
