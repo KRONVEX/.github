@@ -88,6 +88,12 @@
 
 ---
 
+## Flagship Commercial Product
+
+- **Dashboard Options v3** (`dashboardoptions.com` — *domain reserved; 32/32 modules built complete locally, pending cloud production launch*) — KRONVEX's flagship 32-module institutional options & quantitative intelligence SaaS terminal engineered in **Rust 1.90 + Go 1.26 + React 19**, unifying live US & Crypto Options Dealer GEX/Greeks, 3D GEX & IV surfaces, Middle East & Strait of Hormuz geopolitical risk mapping, zero-LLM-cost deterministic AI (**Mr. Shark**), and Code-Mode MCP (`-98.6%` tokens) across 6 languages including Arabic RTL.
+
+---
+
 ## Ecosystem & Flagship Initiatives
 
 <!-- ORG-REPOS:START -->
@@ -195,6 +201,7 @@
 <h4 align="center">Systems, Data &amp; Production Infrastructure</h4>
 <p align="center">
   <a href="https://www.rust-lang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="42" height="42"/></a>
+  <a href="https://go.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="42" height="42"/></a>
   <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="42" height="42"/></a>
   <a href="https://redis.io/" target="_blank"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" width="42" height="42"/></a>
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="42" height="42"/></a>
